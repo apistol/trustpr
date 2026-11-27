@@ -48,7 +48,7 @@ const HeroTrustPR = () => {
 								className="banner-desc-area wow fadeInUp"
 								data-wow-delay=".7s"
 							>
-								<ButtonPrimary text={"Hai să vorbim"} url={"/contact"} />
+								<ButtonPrimary text={"Hai să vorbim"} url={"https://wa.me/40762552951"} target="_blank" />
 								<div className="banner-desc">
 									Agenție boutique de comunicare
 								</div>
